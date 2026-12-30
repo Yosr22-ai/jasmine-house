@@ -1,0 +1,96 @@
+:root {
+    --green: #4f7a5b;
+    --cream: #faf8f2;
+    --dark-green: #3f5d45;
+    --gold: #d4af37;
+
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background-color: var(--cream);
+}
+
+
+h1 {
+    color: var(--green);
+}
+
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: white;
+}
+
+nav ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    color: var(--dark-green);
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a {
+    color: var(--green);
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline; 
+}
+
+main {
+    max-width: 1100 px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+footer {
+    padding: 2rem 1rem;
+    text-align: center;
+    color: white;
+    background-color: var(--dark-green);
+}
+
+.services{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.services li {
+    flex: 1 1 200px;
+    padding: 1.5rem;
+    text-align: center;
+    background-color: white;
+    border-bottom: 4px solid var(--gold);
+}
+
+.story figure {
+    margin:  0;
+    text-align: center;
+}
+
+footer  a {
+    color:darkblue; 
+}
+
