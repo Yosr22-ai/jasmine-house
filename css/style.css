@@ -104,3 +104,20 @@ footer  a {
     color: white;
     background-color: var(--dark-green);
 }
+
+.carousel {
+    margin: 2rem 0;
+}
+
+.carousel img {
+    width: 100%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: var(--dark-green);
+}
+
+section {
+    margin: 2rem 0;
+}
