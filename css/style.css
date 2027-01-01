@@ -121,3 +121,10 @@ footer  a {
 section {
     margin: 2rem 0;
 }
+
+.rooms-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+}
+
