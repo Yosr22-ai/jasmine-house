@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasmine House | Booking</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Jasmine House</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="booking.html">Booking</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Book your stay</h1>
+        <p>Fill in the form and choose your room.</p>
+        <form>
+            <fieldset>
+                <legend>About you</legend>
+
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" >
+            </fieldset>
+            <fieldset>
+                <legend>Your stay</legend>
+                <label for="arrival">Arrival</label>
+                <input type="date" id="arrival" name="arrival" required>
+
+                <label for="departure">Departure</label>
+                <input type="date" id="departure" name="departure" required>
+                
+                <label for="room">Room</label>
+                <select id="room" name="room" required>
+                    <option value="">Choose a room</option>
+                    <option value="patio">Patio</option>
+                    <option value="sea">Sea</option>
+                    <option value="sunset">Sunset</option>
+                    <option value="night">Night</option>
+                </select>
+
+                <label for="guests">Number of guests</label>
+                <input type="number" id="guests" name="guests" min="1" max="3" required>
+            </fieldset>
+            <button type="submit" class="btn btn-jasmine">Send my request</button>
+        </form>
+    </main>
+    <footer>
+        <p> Medina of Tunis, Tunisia</p>
+        <p> <a href="tel:+21600000000">+216 00 000 000</a></p>
+        <p><a href="mailto:contact@jasminehouse.com">contact@jasminehouse.com</a></p>
+        <p>&copy; 2026 Jasmine House</p>
+    </footer>
+
+<script src="bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>

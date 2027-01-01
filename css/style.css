@@ -142,3 +142,24 @@ thead th {
     color: white;
     background-color: var(--green);
 }
+
+form {
+    padding: 1.5rem;
+    background-color: white;
+}
+
+fieldset {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+}
+
+input, select {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid gray;
+    border-radius: 6px;
+}
