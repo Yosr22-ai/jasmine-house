@@ -26,6 +26,7 @@ img {
 
 header {
     display: flex;
+    flex-direction: column;
     justify-content: space-between;
     align-items: center;
     padding: 1rem 2rem;
@@ -124,7 +125,7 @@ section {
 
 .rooms-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat 1fr;
     gap: 1.5rem;
 }
 
@@ -170,4 +171,20 @@ input, select {
 
 .confirmation:target {
     display: block;
+}
+
+@media (min-width: 768px) {
+    header {
+        flex-direction: row;
+    }
+
+    .rooms-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .rooms-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
 }
