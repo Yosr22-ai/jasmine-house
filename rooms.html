@@ -24,11 +24,13 @@
 
         <div class="rooms-grid">
             <div class="card">
-                <img src="images/room-patio.svg" class="card-img-top" alt="Green room with a garfen view">
+                <img src="images/room-patio.svg" class="card-img-top" alt="Green room with a garden view">
                 <div class="card-body">
                     <h2 class="card-title">Patio</h2>
                     <p class="card-text">Quiet and green, next to the fountain.</p>
+                    <button type="button" class="btn btn-jasmine" data-bs-toggle="modal" data-bs-target="#modal-patio">Details</button>
                 </div>
+
             </div>
             <div class="card">
                 <img src="images/room-sea.svg" class="card-img-top" alt="Blue room with a sea view">
@@ -40,8 +42,31 @@
             <div class="card">
                 <img src="images/room-sunset.svg" class="card-img-top" alt="room with a sunset view">
                 <div class="card-body">
-                    <h2 class="card-title">sunset</h2>
+                    <h2 class="card-title">Sunset</h2>
                     <p class="card-text">Warm colors for the end of the day.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="images/room-night.svg" class="card-img-top" alt="Dark blue room with a view of the night sky">
+                <div class="card-body">
+                    <h2 class="card-title">Night</h2>
+                    <p class="card-text">Dark blue and gold, under the stars.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modal-patio" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title">Patio room</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Size: 18 m²</p>
+                        <p>Beds: 1 double bed</p>
+                        <p>View: the patio and its jasmine</p>
+                    </div>
                 </div>
             </div>
         </div>
